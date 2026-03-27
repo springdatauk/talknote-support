@@ -3,115 +3,196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Talk Note - Support</title>
+  <title>Talk Note Support</title>
   <style>
     :root {
-      --bg: #FAF6F1;
-      --card: #FFFFFF;
-      --text: #1A1A1A;
-      --muted: #6B6B6B;
-      --accent: #C06A3E;
-      --border: #E8E2DB;
+      --bg: #f7f2ea;
+      --surface: rgba(255, 255, 255, 0.88);
+      --text: #23252f;
+      --muted: #667085;
+      --accent: #dc6d3b;
+      --accent-soft: #f3ddc7;
+      --border: rgba(35, 37, 47, 0.08);
+      --shadow: 0 18px 50px rgba(66, 44, 25, 0.10);
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-      background: var(--bg);
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(243, 221, 199, 0.8), transparent 32%),
+        linear-gradient(180deg, #fbf7f2 0%, #f4ede4 100%);
       color: var(--text);
       line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
     }
-    .container { max-width: 680px; margin: 0 auto; padding: 60px 24px; }
-    .icon {
-      width: 80px; height: 80px; border-radius: 18px;
-      background: #2C2C2E;
-      display: flex; align-items: center; justify-content: center;
-      margin-bottom: 24px;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 56px 20px 80px;
     }
-    .icon svg { width: 44px; height: 44px; }
-    h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
-    .tagline { color: var(--muted); font-size: 17px; margin-bottom: 40px; }
+
+    .hero,
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px;
-      margin-bottom: 20px;
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
     }
-    .card h2 { font-size: 20px; font-weight: 600; margin-bottom: 16px; }
-    .card p { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
-    .card p:last-child { margin-bottom: 0; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .link-row {
-      display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 40px;
+
+    .hero {
+      padding: 36px;
+      margin-bottom: 24px;
+      overflow: hidden;
+      position: relative;
     }
-    .link-row a {
-      font-size: 15px; font-weight: 500;
-      padding: 10px 20px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      background: var(--card);
-      color: var(--text);
-      transition: border-color 0.2s;
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -30px;
+      bottom: -30px;
+      width: 180px;
+      height: 180px;
+      border-radius: 999px;
+      background: rgba(243, 221, 199, 0.65);
     }
-    .link-row a:hover { border-color: var(--accent); text-decoration: none; }
-    .footer {
-      margin-top: 48px; padding-top: 24px;
-      border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 13px;
-      text-align: center;
+
+    h1,
+    h2 {
+      margin-top: 0;
+      line-height: 1.1;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      margin-bottom: 12px;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    .lede {
+      max-width: 720px;
+      font-size: 1.08rem;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .card {
+      padding: 24px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    ul {
+      margin: 14px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="icon">
-      <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M6 22C6 22 9 16 13 16C17 16 17 28 22 28C27 28 27 14 31 14C35 14 38 22 38 22"
-              stroke="#C06A3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </div>
-    <h1>Talk Note</h1>
-    <p class="tagline">Your private voice journal. Speak freely, reflect often.</p>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Talk Note</div>
+      <h1>Private voice journaling, built for Apple review and user support.</h1>
+      <p class="lede">
+        Talk Note is a local-first voice journal for iPhone and iPad. Record entries,
+        transcribe them on device, and revisit them later without creating an account
+        or sending your journal to a custom backend.
+      </p>
+    </section>
 
-    <div class="link-row">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:hello@springdata.uk">Contact Support</a>
-    </div>
+    <section class="grid">
+      <article class="card">
+        <h2>Privacy Policy</h2>
+        <p class="muted">
+          How Talk Note stores recordings and transcripts, which permissions it asks
+          for, and how reminders and subscriptions work.
+        </p>
+        <a class="link" href="privacy.html">Open privacy policy</a>
+      </article>
 
-    <div class="card">
-      <h2>Get Help</h2>
-      <p>Having trouble with Talk Note? We're here to help. Reach out and we'll get back to you as soon as possible.</p>
-      <p>Email: <a href="mailto:hello@springdata.uk">hello@springdata.uk</a></p>
-    </div>
+      <article class="card">
+        <h2>Support</h2>
+        <p class="muted">
+          Contact information for App Store users and common troubleshooting steps for
+          recording, transcription, reminders, widgets, and purchases.
+        </p>
+        <a class="link" href="support.html">Open support page</a>
+      </article>
 
-    <div class="card">
-      <h2>Common Questions</h2>
-      <p><strong>Where is my data stored?</strong><br>
-      All your journal entries, recordings, and transcriptions are stored locally on your device. Nothing is uploaded to any server.</p>
-      <p><strong>How does transcription work?</strong><br>
-      Talk Note uses Apple's on-device speech recognition to transcribe your recordings. Your voice data never leaves your device.</p>
-      <p><strong>What do I get with Talk Note Pro?</strong><br>
-      Pro unlocks unlimited entries, unlimited recording length, full-text search, tags, export to text/PDF, and daily reminders.</p>
-      <p><strong>How do I restore my subscription?</strong><br>
-      Go to Settings in the app and tap "Restore Purchases". Your subscription is tied to your Apple ID.</p>
-      <p><strong>Can I export my entries?</strong><br>
-      Yes, with Talk Note Pro you can export individual entries as plain text or PDF files.</p>
-      <p><strong>How do I delete an entry?</strong><br>
-      Open the entry, tap the menu, and select Delete. The recording and transcript will be permanently removed from your device.</p>
-    </div>
+      <article class="card">
+        <h2>Terms</h2>
+        <p class="muted">
+          Terms of use reference page for Talk Note, including App Store subscription
+          billing and the Apple standard EULA.
+        </p>
+        <a class="link" href="terms.html">Open terms page</a>
+      </article>
+    </section>
 
-    <div class="card">
-      <h2>App Information</h2>
-      <p>Developer: Spring Data Ltd</p>
-      <p>Contact: <a href="mailto:hello@springdata.uk">hello@springdata.uk</a></p>
-    </div>
-
-    <div class="footer">
-      &copy; 2025 Spring Data Ltd. All rights reserved.
-    </div>
-  </div>
+    <section class="card" style="margin-top: 16px;">
+      <h2>Support Contact</h2>
+      <p>
+        Email: <a href="mailto:hello@springdata.uk">hello@springdata.uk</a>
+      </p>
+      <ul>
+        <li>App: Talk Note</li>
+        <li>Platform: iPhone and iPad</li>
+        <li>Support channel: email only</li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>

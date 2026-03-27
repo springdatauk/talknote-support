@@ -3,97 +3,198 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Talk Note - Privacy Policy</title>
+  <title>Talk Note Privacy Policy</title>
   <style>
     :root {
-      --bg: #FAF6F1;
-      --card: #FFFFFF;
-      --text: #1A1A1A;
-      --muted: #6B6B6B;
-      --accent: #C06A3E;
-      --border: #E8E2DB;
+      --bg: #f7f2ea;
+      --surface: rgba(255, 255, 255, 0.9);
+      --text: #23252f;
+      --muted: #667085;
+      --accent: #dc6d3b;
+      --accent-soft: #f3ddc7;
+      --border: rgba(35, 37, 47, 0.08);
+      --shadow: 0 18px 50px rgba(66, 44, 25, 0.10);
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-      background: var(--bg);
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(243, 221, 199, 0.8), transparent 32%),
+        linear-gradient(180deg, #fbf7f2 0%, #f4ede4 100%);
       color: var(--text);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
+      line-height: 1.65;
     }
-    .container { max-width: 680px; margin: 0 auto; padding: 60px 24px; }
-    .back { display: inline-block; font-size: 14px; color: var(--accent); margin-bottom: 32px; text-decoration: none; }
-    .back:hover { text-decoration: underline; }
-    h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
-    .date { color: var(--muted); font-size: 14px; margin-bottom: 40px; display: block; }
-    h2 { font-size: 20px; font-weight: 600; margin: 32px 0 12px; }
-    p { font-size: 15px; color: var(--muted); margin-bottom: 16px; }
-    ul { padding-left: 20px; margin-bottom: 16px; }
-    li { font-size: 15px; color: var(--muted); margin-bottom: 8px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 56px 20px 80px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    h1,
+    h2 {
+      margin-top: 0;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.25rem);
+      margin-bottom: 10px;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+
+    p,
+    li {
+      color: var(--text);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
     .footer {
-      margin-top: 48px; padding-top: 24px;
-      border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 13px;
-      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.95rem;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <a class="back" href="index.html">&larr; Back to Support</a>
-    <h1>Privacy Policy</h1>
-    <span class="date">Effective date: 26 March 2025</span>
+  <main>
+    <section class="card">
+      <div class="eyebrow">Privacy Policy</div>
+      <h1>Talk Note Privacy Policy</h1>
+      <p class="muted">Effective date: March 26, 2026</p>
 
-    <p>Talk Note ("the App") is developed and maintained by Spring Data Ltd ("we", "us", "our"). We are committed to protecting your privacy. This policy explains how the App handles your information.</p>
+      <p>
+        Talk Note is a private voice journal for iPhone and iPad. It is designed to let
+        you record voice entries, transcribe them on device, and revisit them later with
+        as little friction as possible.
+      </p>
 
-    <h2>1. Data We Collect</h2>
-    <p><strong>We do not collect any personal data.</strong></p>
-    <p>Talk Note is designed as a private, offline-first voice journal. All data you create in the App — including voice recordings, transcriptions, tags, and preferences — is stored exclusively on your device. We have no servers that receive, store, or process your data.</p>
+      <h2>Information Talk Note Stores</h2>
+      <p>
+        Talk Note stores the journal content you create in the app, including your audio
+        recordings, transcripts, entry dates, favourites, tags, and local reminder
+        settings.
+      </p>
 
-    <h2>2. Voice Recordings &amp; Transcription</h2>
-    <p>When you record a journal entry, the audio is saved locally on your device. Transcription is performed using Apple's on-device speech recognition (Speech framework with on-device processing enabled). Your voice data is not sent to any external server, including ours.</p>
+      <h2>How Your Information Is Used</h2>
+      <p>
+        Your information is used only to provide Talk Note features such as recording,
+        on-device transcription, timeline browsing, search, exporting, favourites, tags,
+        widgets, and daily reminders.
+      </p>
 
-    <h2>3. Microphone &amp; Speech Recognition Permissions</h2>
-    <p>The App requests access to:</p>
-    <ul>
-      <li><strong>Microphone:</strong> Required to record your voice journal entries. Audio is stored locally on your device only.</li>
-      <li><strong>Speech Recognition:</strong> Required to transcribe your recordings into text. Processing occurs on your device using Apple's on-device speech recognition engine.</li>
-    </ul>
-    <p>You can revoke these permissions at any time in your device's Settings. Without microphone access, you will not be able to create new entries.</p>
+      <h2>Data Storage</h2>
+      <p>
+        Talk Note is designed to store your journal data locally on your device. Talk
+        Note does not operate a custom backend service for collecting or storing your
+        recordings or transcripts.
+      </p>
 
-    <h2>4. Notifications</h2>
-    <p>Talk Note Pro users may enable daily reminders. These are local notifications scheduled on your device. No notification data is sent to or processed by any server.</p>
+      <h2>Microphone Access</h2>
+      <p>
+        Talk Note requests microphone access only so you can record voice journal
+        entries.
+      </p>
 
-    <h2>5. Subscriptions &amp; Purchases</h2>
-    <p>Talk Note offers optional Pro subscriptions (monthly and yearly) through Apple's App Store. All payment processing is handled entirely by Apple. We do not receive, store, or have access to your payment information, Apple ID, or billing details. Please refer to <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a> for information on how Apple handles purchase data.</p>
+      <h2>Speech Recognition</h2>
+      <p>
+        Talk Note requests speech recognition access so it can transcribe your journal
+        entries and make them searchable inside the app.
+      </p>
 
-    <h2>6. Third-Party Services</h2>
-    <p>The App does not integrate any third-party analytics, advertising, tracking, or crash reporting services. The only external service interaction is with the Apple App Store for subscription management, which is governed by Apple's terms and privacy policy.</p>
+      <h2>Notifications</h2>
+      <p>
+        If you enable reminders, Talk Note uses local notifications on your device to
+        remind you to record an entry. Reminder scheduling is used only for those local
+        notifications.
+      </p>
 
-    <h2>7. Data Storage &amp; Security</h2>
-    <p>All App data is stored in the application's sandboxed container on your device, protected by iOS's built-in security measures including device encryption. We do not have access to your data. If you delete the App, all associated data (recordings, transcripts, preferences) is permanently removed from your device.</p>
+      <h2>Subscriptions and Purchases</h2>
+      <p>
+        If you buy Talk Note Pro, billing and subscription management are handled by
+        Apple through your Apple Account. Talk Note uses Apple frameworks to determine
+        whether Pro features should be unlocked. Talk Note does not collect your payment
+        card details.
+      </p>
 
-    <h2>8. Data Sharing</h2>
-    <p>We do not share, sell, rent, or disclose your data to any third party. Since all data remains on your device, there is no data for us to share.</p>
+      <h2>Analytics and Tracking</h2>
+      <p>
+        Talk Note does not include third-party advertising SDKs, does not track you
+        across apps or websites for advertising, and does not sell personal information.
+      </p>
 
-    <h2>9. Children's Privacy</h2>
-    <p>Talk Note is not directed at children under the age of 13. We do not knowingly collect any information from children. As the App does not collect any data from any user, no special provisions are required.</p>
+      <h2>Sharing and Export</h2>
+      <p>
+        Talk Note only shares content outside the app when you explicitly choose to
+        export or share an entry.
+      </p>
 
-    <h2>10. Your Rights</h2>
-    <p>Since Talk Note does not collect or transmit any personal data, there is no personal data held by us to access, correct, or delete. You have full control over all data on your device — you can delete individual entries within the App or remove all data by deleting the App.</p>
+      <h2>Your Choices</h2>
+      <ul>
+        <li>You can edit or delete entries directly in the app.</li>
+        <li>You can disable microphone, speech recognition, or notification access in iOS or iPadOS Settings.</li>
+        <li>You can manage or cancel subscriptions through your Apple Account subscription settings.</li>
+      </ul>
 
-    <h2>11. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. We encourage you to review this page periodically.</p>
+      <h2>Contact</h2>
+      <p>
+        If you have privacy questions about Talk Note, contact
+        <a href="mailto:hello@springdata.uk">hello@springdata.uk</a>.
+      </p>
 
-    <h2>12. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy or the App, please contact us:</p>
-    <p>Email: <a href="mailto:hello@springdata.uk">hello@springdata.uk</a></p>
-
-    <div class="footer">
-      &copy; 2025 Spring Data Ltd. All rights reserved.
-    </div>
-  </div>
+      <p class="footer">
+        This page is intended to serve as the public privacy policy for Talk Note in App
+        Store Connect and for App Review.
+      </p>
+    </section>
+  </main>
 </body>
 </html>
